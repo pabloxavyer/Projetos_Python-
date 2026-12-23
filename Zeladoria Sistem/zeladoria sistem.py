@@ -3,15 +3,27 @@ import datetime
 print("ZELADORIA SISTEM")
 print("Sistema de controle de solicitações ligado a zeladoria do bairro!")
 
+#menu
+
+print(f"[1] Dados pessoais
+[2] Cadastrar denuncia
+[3] Consultar denuncia
+[4] Completar denuncia
+[5] Reservado")
+
+print(f"Escolha umas das opções acima: ")
+menu = int(input(""))
+if menu == 1:
+
 #cadastro
-nome = input("Insira seu nome: ")
+  nome = input("Insira seu nome: ")
 while True:
   idade = int(input("Insira sua idade: "))
   if idade < 18:
     print("Para solicitações é necessario ser maior de idade!")
   else:
     break
-
+elif menu == 2:
 #chamado
 chamados = {}
 prefixo = "AAA"
@@ -32,7 +44,7 @@ while True:
               "descritivo": descritivo
            }
   contador += 1
-  sair = input("Para finalizar o chamado digite 'sair: ")
+  sair = input("Para finalizar o chamado digite 'sair: ").strip().lower()
   if sair == "sair":
     break
 
