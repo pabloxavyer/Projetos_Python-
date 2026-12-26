@@ -1,28 +1,28 @@
 import datetime
+menu = ""
+chamados = {}
 #apresentação
 print("ZELADORIA SISTEM")
 print("Sistema de controle de solicitações ligado a zeladoria do bairro!")
 
 #menu
 
-print(f"[1] Dados pessoais
+print(f"""[1] Dados pessoais
 [2] Cadastrar denuncia
 [3] Consultar denuncia
-[4] Completar denuncia
-[5] Reservado")
+[4] Complementar denuncia
+[5] Reservado""")
 
 print(f"Escolha umas das opções acima: ")
-menu = int(input(""))
+menu = input("")
 if menu == 1:
-
-#cadastro
   nome = input("Insira seu nome: ")
-while True:
-  idade = int(input("Insira sua idade: "))
-  if idade < 18:
-    print("Para solicitações é necessario ser maior de idade!")
-  else:
-    break
+  while True:
+    idade = int(input("Insira sua idade: "))
+    if idade < 18:
+      print("Para solicitações é necessario ser maior de idade!")
+    else:
+      break
 elif menu == 2:
 #chamado
 chamados = {}
@@ -50,3 +50,23 @@ while True:
 
 print("Solicitação registrada conforme informações: ")
 print(chamados)
+elif menu = 3:
+  print(f"Chamados regitrados: ")
+  print(chamados)
+elif menu = 4:
+  atualizar = input("Qual chamado deseja atualizar! ")
+  if atualizar in chamados[codigo]:
+    print(f"Atualize o que for necessario no chamado {chamados[codigo]}")
+    chamados[codigo] = {"solicitante": nome,
+                  "data": data,
+                  "horario": horario,
+                  "local": local,
+                  "descritivo": descritivo
+               }
+  else:
+  print(f"codigo {atualizar} nao encontrado.")
+  break
+elif menu = 5:
+  sair = input("Opção usada para fechar o programa por enquanto, digite 'sair' para fecha: ").strip().lower()
+    if sair == "sair":
+      break
