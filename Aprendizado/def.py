@@ -1,7 +1,9 @@
 def cadastro_pessoais():
   nome = input("Digite seu nome: ").strip().title()
   idade = int(input("Qual seria sua idade? "))
-  print("Nome salvo na base de dados:" nome)
+  dados_pessoais = {"Solicitante": nome,
+  "Idade": idade}
+  return nome
 def fechar_app():
   print("Saindo do applicativo...")
 while True:
@@ -23,8 +25,8 @@ def cadastrar_informações():
       break
 def cadastrar_denuncias():
   if nome == None:
-      print("Cadastre primeiro seus dados")
-      break
+    print("Cadastre primeiro seus dados")
+    return nome
   chamados = {}
   prefixo = "AAA"
   contador = 1
